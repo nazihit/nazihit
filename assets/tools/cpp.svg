@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="58" height="26" viewBox="0 0 58 26" role="img" aria-label="C++">
+  <title>C++</title>
+  <!-- Lucide CodeXml icon. See LICENSE.txt in this directory. -->
+  <style>
+    svg { color: #1d53a5; }
+    .bg { fill: #e6ecf5; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #a9ccff; }
+      .bg { fill: #1e2631; }
+    }
+  </style>
+  <rect class="bg" width="58" height="26" rx="5"/>
+  <g transform="translate(8 5.5) scale(.625)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+    <path d="m18 16 4-4-4-4"/>
+    <path d="m6 8-4 4 4 4"/>
+    <path d="m14.5 4-5 16"/>
+  </g>
+  <text x="28" y="17" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="currentColor">C++</text>
+</svg>

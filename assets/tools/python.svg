@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="26" viewBox="0 0 77 26" role="img" aria-label="Python">
+  <title>Python</title>
+  <!-- Lucide Terminal icon. See LICENSE.txt in this directory. -->
+  <style>
+    svg { color: #876011; }
+    .bg { fill: #f2eee5; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #ffce78; }
+      .bg { fill: #282622; }
+    }
+  </style>
+  <rect class="bg" width="77" height="26" rx="5"/>
+  <g transform="translate(8 5.5) scale(.625)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+    <path d="M12 19h8"/>
+    <path d="m4 17 6-6-6-6"/>
+  </g>
+  <text x="28" y="17" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="currentColor">Python</text>
+</svg>

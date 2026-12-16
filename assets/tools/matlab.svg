@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="26" viewBox="0 0 86 26" role="img" aria-label="MATLAB">
+  <title>MATLAB</title>
+  <!-- Lucide ChartNoAxesCombined icon. See LICENSE.txt in this directory. -->
+  <style>
+    svg { color: #a44025; }
+    .bg { fill: #f5eae7; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #ffa58b; }
+      .bg { fill: #282124; }
+    }
+  </style>
+  <rect class="bg" width="86" height="26" rx="5"/>
+  <g transform="translate(8 5.5) scale(.625)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+    <path d="M12 16v5"/>
+    <path d="M16 14v7"/>
+    <path d="M20 10v11"/>
+    <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/>
+    <path d="M4 18v3"/>
+    <path d="M8 14v7"/>
+  </g>
+  <text x="28" y="17" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="currentColor">MATLAB</text>
+</svg>

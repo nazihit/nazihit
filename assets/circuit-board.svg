@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 208" width="800" height="208" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Nazanin · Computer Engineering</title>
+  <desc id="desc">Light pulses along copper traces to a purple chip bearing the letter N.</desc>
+  <style>
+    .nn-pulses use { stroke-dashoffset: -55; animation: spark 3.9s linear infinite; }
+    .cursor { animation: blink 2s steps(1) infinite; }
+    @keyframes spark { from { stroke-dashoffset: 0 } to { stroke-dashoffset: -259 } }
+    @keyframes blink { 0%, 70% { opacity: 1 } 71%, 100% { opacity: .13 } }
+    @media (prefers-reduced-motion: reduce) {
+      .nn-pulses use, .cursor { animation: none; }
+    }
+    @media (max-width: 430px) {
+      .subtitle { font-size: 26px; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1=".1" y2=".4">
+      <stop stop-color="#201c3d"/>
+      <stop offset=".69" stop-color="#35265c"/>
+      <stop offset="1" stop-color="#201c3d"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="624" cy="94" r="250">
+      <stop stop-color="#6347a5"/>
+      <stop offset="1" stop-color="#6347a5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="rounded"><rect width="800" height="208" rx="11"/></clipPath>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".9" fill="#d5c9fa" opacity=".1"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="800" height="208" fill="url(#base)"/>
+    <rect width="800" height="208" fill="url(#glow)"/>
+    <rect width="800" height="208" fill="url(#dots)"/>
+    <g transform="translate(400)">
+      <defs>
+        <linearGradient id="nn-wire" gradientUnits="userSpaceOnUse" x1="0" x2="397">
+          <stop stop-color="#9171ec" stop-opacity="0"/>
+          <stop offset=".37" stop-color="#977cf2" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#a383ff" stop-opacity=".48"/>
+        </linearGradient>
+        <linearGradient id="nn-chip" x2="1" y2="1">
+          <stop stop-color="#9678ef"/><stop offset=".38" stop-color="#4c3988"/><stop offset="1" stop-color="#271758"/>
+        </linearGradient>
+        <linearGradient id="nn-die" x1="0" y1="0" x2=".95" y2=".84">
+          <stop stop-color="#f8d5fa"/><stop offset=".42" stop-color="#bc98ff"/><stop offset="1" stop-color="#9061f7"/>
+        </linearGradient>
+        <linearGradient id="nn-gold" x2="0" y2="1">
+          <stop stop-color="#fff5c3"/><stop offset=".7" stop-color="#ffa782"/><stop offset="1" stop-color="#ea877d"/>
+        </linearGradient>
+        <filter id="nn-blur" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="3"/>
+        </filter>
+        <path id="nn-star" d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6Z"/>
+        <g id="nn-contact">
+          <path d="M0 0v5l-11 6.4V6Z" fill="#ab6283"/>
+          <path d="M0 0l-11 6.4-5-3L-5-3Z" fill="url(#nn-gold)"/>
+          <path d="M-11 6.4v5l-5-3v-5Z" fill="#f3a074"/>
+        </g>
+        <g id="nn-pins">
+          <use href="#nn-contact"/><use href="#nn-contact" x="10" y="5.6"/><use href="#nn-contact" x="20" y="11.2"/>
+          <use href="#nn-contact" x="30" y="16.8"/><use href="#nn-contact" x="40" y="22.4"/><use href="#nn-contact" x="50" y="28"/>
+        </g>
+        <path id="nn-top" d="M-75-3-7-41Q0-45 7-41L75-3Q81 0 75 4L7 42Q0 46-7 42L-75 4Q-81 0-75-3Z"/>
+        <path id="nn-trace-1" d="M13 44H94L119 58H149L208 91"/>
+        <path id="nn-trace-2" d="M0 168H99L130 151H155L211 119"/>
+        <path id="nn-trace-3" d="M276 133 340 169H374L412 190"/>
+        <path id="nn-trace-4" d="M293 81 353 47H382L416 28"/>
+        <path id="nn-trace-5" d="M257 70 308 41V22L353-3"/>
+        <path id="nn-trace-6" d="M246 141 189 173V186L150 208"/>
+      </defs>
+      <g fill="none" stroke="url(#nn-wire)" stroke-linejoin="round" stroke-width="1.25">
+        <path d="M2 32H72L95 19H131L232 76M43 69H123L191 107M47 86H118L157 108H184M57 123H144L171 108H190M8 153H95L119 139H149L194 114M13 182H125L223 127M32 194H133L229 140M98 0 194 54H216L239 67M174-5 216 19V39L246 56M207-2 237 15V37L252 46M246 62 291 37V16L323-2M271 71 329 39V28L382-2M288 78 362 36H382L402 25M309 94 360 65H405M318 103 360 79H380L409 62M317 111 362 137H408M304 119 370 156H415M293 125 349 157H362M272 143 308 163V182L359 211M258 147 290 165V187L331 211M233 164V188L272 210M208 210 221 202V183"/>
+        <use href="#nn-trace-1"/><use href="#nn-trace-2"/><use href="#nn-trace-3"/><use href="#nn-trace-4"/><use href="#nn-trace-5"/><use href="#nn-trace-6"/>
+      </g>
+      <g stroke="#c3a9ff" stroke-width="1.3" fill="#39235f">
+        <circle cx="95" cy="19" r="3"/><circle cx="119" cy="58" r="2.8"/><circle cx="118" cy="86" r="2.8"/>
+        <circle cx="119" cy="139" r="2.8"/><circle cx="155" cy="151" r="2.8"/><circle cx="133" cy="194" r="3"/>
+        <circle cx="237" cy="37" r="2.8"/><circle cx="291" cy="16" r="3"/><circle cx="362" cy="36" r="2.8"/>
+        <circle cx="360" cy="79" r="2.8"/><circle cx="362" cy="137" r="2.8"/><circle cx="362" cy="157" r="2.8"/>
+        <circle cx="290" cy="187" r="2.8"/><circle cx="221" cy="183" r="2.8"/><circle cx="189" cy="186" r="2.8"/>
+      </g>
+      <g class="nn-pulses" stroke="#ffbf90" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="14 245">
+        <use href="#nn-trace-1" style="animation-delay:-.1s"/><use href="#nn-trace-2" style="animation-delay:-1.35s"/>
+        <use href="#nn-trace-3" style="animation-delay:-.7s"/><use href="#nn-trace-4" style="animation-delay:-2.65s"/>
+        <use href="#nn-trace-5" style="animation-delay:-.2s"/><use href="#nn-trace-6" style="animation-delay:-1.28s"/>
+      </g>
+      <g transform="translate(249 93)">
+        <use href="#nn-top" transform="translate(0 25) scale(1.07)" fill="#a586ff" filter="url(#nn-blur)"/>
+        <use href="#nn-top" transform="translate(0 23) scale(1.09)" fill="#43296f" stroke="#be93ff"/>
+        <use href="#nn-pins" transform="translate(-69 19)"/>
+        <use href="#nn-pins" transform="translate(69 19) scale(-1 1)"/>
+        <path d="M-78 0V15Q-78 18-75 20L-7 58Q0 62 7 58L75 20Q78 18 78 15V0Z" fill="#281452" stroke="#a279e7"/>
+        <path d="M-77 1V15Q-77 18-74 19L-7 57Q-3 59 0 59V41Z" fill="#584194"/>
+        <use href="#nn-top" y="9" stroke="#b48bff" fill="none"/>
+        <use href="#nn-top" fill="url(#nn-chip)" stroke="#ddbeff" stroke-width="1.6"/>
+        <use href="#nn-top" transform="scale(.86)" fill="none" stroke="#ae96eb"/>
+        <use href="#nn-top" transform="translate(0 1) scale(.71)" fill="#2c1a56" stroke="#c8a9ff"/>
+        <use href="#nn-top" transform="translate(0 -5) scale(.71)" fill="url(#nn-die)" stroke="#f3eaff" stroke-width="2"/>
+        <path d="M-11 11V-11L11 11V-11" transform="translate(0 -5) skewX(-14)" fill="none" stroke="#332359" stroke-width="6.4" stroke-linecap="square" stroke-linejoin="bevel"/>
+        <circle cx="-56" cy="0" r="2.4" fill="#ffd68e"/>
+      </g>
+      <g fill="#ffd8a6"><use href="#nn-star" transform="translate(162 27) scale(1.1)"/><use href="#nn-star" x="379" y="109"/><use href="#nn-star" transform="translate(324 187) scale(.7)"/></g>
+      <g fill="#eee1ff"><use href="#nn-star" transform="translate(151 125) scale(.8)"/><use href="#nn-star" x="332" y="59"/><circle cx="211" cy="28" r="1.7"/><circle cx="162" cy="175" r="1.6"/><circle cx="364" cy="179" r="1.4"/></g>
+    </g>
+    <text x="46" y="101" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" letter-spacing="-2.1" fill="#fff9ff">Hi, I’m <tspan fill="#ffc796">Nazanin</tspan><tspan class="cursor" fill="#ffc796" font-weight="500">_</tspan></text>
+    <text class="subtitle" x="46" y="144" fill="#d5c9fa" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing=".5" font-size="20">Computer Engineering</text>
+  </g>
+</svg>
